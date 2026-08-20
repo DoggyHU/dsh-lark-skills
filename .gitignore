@@ -1,0 +1,9 @@
+# 只跟踪 lark-* 适配版 skill，排除目录里的其它用户 skill
+dsh-writing-anti-ai/
+Knowsth/
+Projresearch/
+
+# 系统/临时文件
+Thumbs.db
+.DS_Store
+*.tmp
